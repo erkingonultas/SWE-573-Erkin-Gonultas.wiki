@@ -100,10 +100,6 @@ A typical response for the above request looks like this:
 
 The Wikidata API is highly versatile, providing developers with powerful tools for both querying and modifying data. It offers multilingual support and allows for the extraction of structured data via SPARQL and RESTful endpoints. Authentication is not required for read operations, making it accessible for most data retrieval use cases. However, OAuth authentication is necessary for write operations. The API response is well-organized and offers rich data that can be used in knowledge graph applications.
 
-Here’s how you can add a "References" section to your Wikidata API examination document:
-
----
-
 ### References
 
 1. **Wikidata API Documentation**    
