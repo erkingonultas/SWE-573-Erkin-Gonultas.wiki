@@ -1,9 +1,9 @@
 # Software Requirements for Community Artifact Identification Website
 
 ## 1. User Accounts & Authentication
-- **Requirement 1.1:** Users must be able to create accounts using email, social media (Google, Facebook), or anonymous guest login.
+- **Requirement 1.1:** Users must be able to create accounts using email, or anonymous guest login.
 - **Requirement 1.2:** Users must be able to log in, log out, and manage their profiles, including viewing posts and comments history.
-- **Requirement 1.3:** Account security features should include password reset, two-factor authentication, and privacy settings for personal information.
+- **Requirement 1.3:** Account security features should include password reset, and privacy settings for personal information.
 
 ## 2. Posting & Object Submission
 - **Requirement 2.1:** Users must be able to create posts to upload images and descriptions of objects they want help identifying.
