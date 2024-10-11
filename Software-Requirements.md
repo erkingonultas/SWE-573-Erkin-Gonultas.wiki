@@ -37,19 +37,15 @@
 - **Requirement 7.2:** A featured section should highlight popular or rare artifact discoveries, as well as expert-written articles.
 - **Requirement 7.3:** The site should feature a recommendations system that suggests similar posts based on user behavior (e.g., past searches or interactions).
 
-## 8. Mobile Responsiveness & Cross-Platform Support
-- **Requirement 8.1:** The website must be fully responsive and accessible on mobile devices, tablets, and desktops.
-- **Requirement 8.2:** Native apps for iOS and Android should be developed in the future, with push notifications for new comments, replies, and post activities.
+## 8. Notifications & Alerts
+- **Requirement 8.1:** Users must receive notifications for new comments, upvotes, and when their posts receive answers or are marked as resolved.
+- **Requirement 8.2:** Users should be able to manage their notification preferences (email, SMS, push notifications).
 
-## 9. Notifications & Alerts
-- **Requirement 9.1:** Users must receive notifications for new comments, upvotes, and when their posts receive answers or are marked as resolved.
-- **Requirement 9.2:** Users should be able to manage their notification preferences (email, SMS, push notifications).
+## 9. Data Privacy & Security
+- **Requirement 9.1:** All user data must be securely stored, with encryption for sensitive information (e.g., passwords, personal data).
+- **Requirement 9.2:** Users should have the ability to delete their account and associated data at any time.
+- **Requirement 9.3:** The platform must comply with data protection regulations, such as GDPR, ensuring users' privacy rights are respected.
 
-## 10. Data Privacy & Security
-- **Requirement 10.1:** All user data must be securely stored, with encryption for sensitive information (e.g., passwords, personal data).
-- **Requirement 10.2:** Users should have the ability to delete their account and associated data at any time.
-- **Requirement 10.3:** The platform must comply with data protection regulations, such as GDPR, ensuring users' privacy rights are respected.
-
-## 11. Content Reporting & Feedback
-- **Requirement 11.1:** Users must be able to report inappropriate content, spam, or abusive behavior for review by moderators.
-- **Requirement 11.2:** A feedback system should be in place for users to suggest new features, report bugs, or share their experience with the platform.
+## 9. Content Reporting & Feedback
+- **Requirement 9.1:** Users must be able to report inappropriate content, spam, or abusive behavior for review by moderators.
+- **Requirement 9.2:** A feedback system should be in place for users to suggest new features, report bugs, or share their experience with the platform.
