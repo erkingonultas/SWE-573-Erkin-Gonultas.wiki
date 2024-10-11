@@ -46,6 +46,6 @@
 - **Requirement 9.2:** Users should have the ability to delete their account and associated data at any time.
 - **Requirement 9.3:** The platform must comply with data protection regulations, such as GDPR, ensuring users' privacy rights are respected.
 
-## 9. Content Reporting & Feedback
-- **Requirement 9.1:** Users must be able to report inappropriate content, spam, or abusive behavior for review by moderators.
-- **Requirement 9.2:** A feedback system should be in place for users to suggest new features, report bugs, or share their experience with the platform.
+## 10. Content Reporting & Feedback
+- **Requirement 10.1:** Users must be able to report inappropriate content, spam, or abusive behavior for review by moderators.
+- **Requirement 10.2:** A feedback system should be in place for users to suggest new features, report bugs, or share their experience with the platform.
