@@ -35,6 +35,3 @@ Lydian showcases:
 
 This project not only demonstrates the practical application of software engineering principles but also provides a foundation for further enhancements and contributions.
 
----
-
-For more details on the implementation, check the [Architecture](./Architecture.md) or [Getting Started](./Getting-Started.md) sections of this wiki.
